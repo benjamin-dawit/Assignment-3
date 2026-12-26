@@ -3,4 +3,4 @@ I can demonstrate introductory structured programming skills by writing sequenti
 
 I created this program in Oct 29, 2026
 
-At first I was a little confused with how I should loop through the 
+At first, I was a little confused with how I should loop through the name creation and what to do about the user deciding to enter no characters. I was able to solve this problem though after using the method .strip() in the name loop to detect if the user had entered no characters and if they did it would make them retry the name selection. Other than that, this assignment wasn't too difficult in my opinion.
